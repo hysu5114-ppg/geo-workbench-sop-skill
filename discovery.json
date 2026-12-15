@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "name": "geo-workbench-sop-skill",
+  "version": "2.1.0",
+  "decision_contract": {
+    "question": "How do GEO project managers and content operators set up Feishu Bitable API & Newrank Zhihui MCP, diagnose AI answers, 1:1 replicate the standard 13-table GEO workbench (visible fields only) and derive 6-field article plans, and run automated fixed-window reviews?",
+    "trigger": "User invokes /geo-workbench-sop-skill or asks for Feishu API/Newrank MCP setup, Newrank diagnosis, GEO workbench 1:1 table creation, 6-field article derivation, draft/publish checks, hidden official-site sync, or fixed-window visibility & citation reviews.",
+    "decision": "Routes colleagues through 4 modular steps with mandatory confirmation gates (01 Tool Setup -> 02 Newrank Diagnosis -> 03 Workbench 1:1 Build & 6-Field Plan -> 04 Check, Publish Sync & Automated Review).",
+    "evidence": "Newrank Zhihui MCP data (with authorized browser fallback for visual citation pinpointing), client knowledge base and cases, published URLs and actual dates.",
+    "success_measure": "100% brand-agnostic methodology; pauses at every gate; 1:1 visible-only Feishu schema replication; non-generic 6-field briefs; MCP-first + browser-fallback review with strict L1-L4 separation."
+  },
+  "intended_users": ["GEO Project Managers", "GEO Content Operators", "B2B Marketing Strategists"],
+  "input_types": ["Feishu Bitable URL & local .env", "Newrank Zhihui MCP taskId / panel", "Client knowledge base & cases", "Drafts & publish URLs"],
+  "output_artifacts": ["Tool setup verification", "1-sentence content diagnoses", "13-table Feishu Bitable visible schema", "6-field article brief table", "Fixed-window review & cited-article evidence log"],
+  "declared_platform_compatibility": [
+    "OpenAI Codex", "Claude Code", "Antigravity", "Gemini CLI", "Cursor", "Windsurf",
+    "VS Code Copilot", "GitHub Copilot CLI", "Cline", "Roo", "Kilo", "OpenCode",
+    "Goose", "Kiro", "Factory", "Zed", "Augment"
+  ],
+  "risk_and_mutation_boundaries": {
+    "risk_tier": "low",
+    "external_mutations": "Read-only by default; Feishu Bitable API writes and browser visual checks occur only after explicit user confirmation.",
+    "software_mutation_review": "not_applicable",
+    "structured_data_interface": "Newrank Zhihui MCP (primary) + authorized browser fallback; Feishu Bitable API using user-owned local .env credentials."
+  }
+}

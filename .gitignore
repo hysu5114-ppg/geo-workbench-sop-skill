@@ -1,0 +1,10 @@
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.zip
+mcp.json
+config.toml
+.DS_Store
+Thumbs.db
